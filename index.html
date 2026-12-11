@@ -16,7 +16,9 @@
   <p>BARPLANNER wordt geopend...</p>
   <a href="https://script.google.com/macros/s/AKfycbzGglDsHVe94u_8YNoMn-a1lFDb4BIy6U5duQMswmx3Hht4mdgJsJlnUZxlwzI44mRE/exec">Open BARPLANNER</a>
   <script>
+  if (window.navigator.standalone || window.matchMedia('(display-mode: standalone)').matches) {
   window.location.replace(document.querySelector('a').href);
+}
 </script>
 </body>
 </html>
