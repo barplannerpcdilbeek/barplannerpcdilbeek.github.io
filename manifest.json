@@ -1,0 +1,22 @@
+{
+  "name": "BARPLANNER - PC Dilbeek",
+  "short_name": "BARPLANNER",
+  "lang": "nl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#00234D",
+  "theme_color": "#00234D",
+  "icons": [
+    {
+      "src": "barplanner-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "barplanner-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
